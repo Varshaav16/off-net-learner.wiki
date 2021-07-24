@@ -35,4 +35,6 @@ while True:
     else:
         break
 
+chmod +x *.sh
+
 Remove write permission from all files
