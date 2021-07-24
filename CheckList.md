@@ -34,7 +34,16 @@ while True:
     elif comm = 
     else:
         break
-
+*************************
 chmod +x *.sh
-
+*************************
 Remove write permission from all files
+*************************
+k-stocks.py
+
+verify k-stocks.py     ->>>     test-k-stocks.py
+
+Your submission has been accepted
+Test failed
+*************************
+Append bunny on completing the problem
